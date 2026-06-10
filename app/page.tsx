@@ -37,7 +37,7 @@ export default function Home() {
               alt="Vercel logomark"
               width={20}
               height={20}
-            />
+            />한글이 된다. 
             Deploy now
           </a>
           <a
